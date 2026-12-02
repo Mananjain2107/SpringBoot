@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--Part 1-->
+<!--<Project> tag means we are starting our pom.xml file-->
+<!--the <project> tag is the root element (parent element) of the entire POM file-->
+<!-- It contains all the information about your Maven project-->
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <!-- These above tells the rules/schema of our pom.xml file means which tags are allowed-->
+
+<!-- This tells the version of our pom.xml file-->
+    <modelVersion>4.0.0</modelVersion>
+
+<!-- Part 2-->
+    <!-- These three tags identify our Maven project. Together, they are called Maven Project Coordinates. -->
+    <!-- All three tags together uniquely identify our project within the Maven repository ecosystem. -->
+
+<!--A Maven Repository is a place where JAR files and other project artifacts are stored.-->
+<!--- Upload your own JAR files.
+    - Download JAR files created by other developers.
+    - Share libraries between different Java projects.-->
+
+    <!-- Suppose we create a JAR file of our project and upload it to a Maven repository. These coordinates help distinguish
+         our JAR from other projects, even if they have the same name. -->
+
+    <!-- groupId indicates the organization or group to which the project belongs.
+    We generally write it in reverse-domain format. Example: google.com -> com.google or mananjain.com -> com.mananjain -->
+    <groupId>org.example</groupId>
+
+    <!-- artifactId specifies the unique name of our project within the group. -->
+    <artifactId>MavenDemo</artifactId>
+
+    <!-- version specifies the current version of our project.
+         1.0 -> Project version.
+         SNAPSHOT -> Indicates that this is a development version that may change over time. -->
+    <version>1.0-SNAPSHOT</version>
+
+<!-- Part-3-->
+<!--<dependencies> used to specify all the external libraries that our project needs to work-->
+    <dependencies>
+        <dependency>
+            <groupId>com.mysql</groupId>
+            <artifactId>mysql-connector-j</artifactId>
+            <version>9.6.0</version>
+        </dependency>
+
+        <dependency>
+            <groupId>org.hibernate.orm</groupId>
+            <artifactId>hibernate-core</artifactId>
+            <version>7.4.17.Final</version>
+        </dependency>
+    </dependencies>
+
+
+<!-- Part-4-->
+<!-- <Properties> is a container where we define properties (key-value pairs).-->
+<!-- Think of properties as variables in Java.-->
+<!-- For example here property name = maven.compiler.source and property Value =21-->
+    <properties>
+        <maven.compiler.source>21</maven.compiler.source>
+        <maven.compiler.target>21</maven.compiler.target>
+        <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+    </properties>
+
+</project>
