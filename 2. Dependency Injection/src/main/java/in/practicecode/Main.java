@@ -6,8 +6,6 @@ import in.practicecode.notification.PopUpNotificationService;
 import in.practicecode.notification.SmsService;
 
 // Creating an order service,where we can place an order and when order is placed we send a notification
-//TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or
-// click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
 public class Main {
     public static void main(String[] args) {
 //        NotificationService smsNotification = new SmsService();
